@@ -1,3 +1,3 @@
 # Joshna
 This my learning part.<br>
-Author-GnanaJoshna
+Author-Gnana Joshna Gunda
